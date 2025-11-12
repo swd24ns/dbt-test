@@ -1,0 +1,11 @@
+psql_database:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "localhost"
+      port: 54321
+      database: "appdb"
+      schema: "raw"
+      user: "postgres"
+      password: "Str0ng!Passw0rd_B" 

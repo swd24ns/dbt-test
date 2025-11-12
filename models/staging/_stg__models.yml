@@ -1,0 +1,378 @@
+version: 1
+
+models:
+  - name: stg_climate_indicator
+    description: "Climate change indicator data source"
+    columns:
+      - name: F1967
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1968
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1969
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1970
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1971
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1972
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1973
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1974
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1975
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1976
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1977
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1978
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1979
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1980
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1981
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1982
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1983
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1984
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1985
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1986
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1987
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1988
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1989
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1990
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1991
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1992
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1993
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1994
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1995
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1996
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1997
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1998
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F1999
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2000
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2001
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2002
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2003
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2004
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2005
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2006
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2007
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2008
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2009
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2010
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2011
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2012
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2013
+        description: ""
+        meta:
+          data_type: double precision
+      - name: F2014
+        description: ""
+        meta:
+          data_type: double precision
+      - name: Country
+        description: ""
+        meta:
+          data_type: text
+      - name: ISO2
+        description: ""
+        meta:
+          data_type: text
+      - name: ISO3
+        description: ""
+        meta:
+          data_type: text
+      - name: Indicator
+        description: ""
+        meta:
+          data_type: text
+      - name: Unit
+        description: ""
+        meta:
+          data_type: text
+      - name: Source
+        description: ""
+        meta:
+          data_type: text
+      - name: CTS_Code
+        description: ""
+        meta:
+          data_type: text
+      - name: CTS_Name
+        description: ""
+        meta:
+          data_type: text
+      - name: CTS_Full_Descriptor
+        description: ""
+        meta:
+          data_type: text
+
+  - name: stg_penguin
+    description: "stg_penguin"
+    columns:
+      - name: Up
+        description: ""
+        meta:
+          data_type: double precision
+      - name: Down
+        description: ""
+        meta:
+          data_type: double precision
+      - name: sp
+        description: ""
+        meta:
+          data_type: double precision
+      - name: cloud_amount
+        description: ""
+        meta:
+          data_type: double precision
+      - name: wind_speed
+        description: ""
+        meta:
+          data_type: double precision
+      - name: precipitation_amount
+        description: ""
+        meta:
+          data_type: double precision
+      - name: pressure
+        description: ""
+        meta:
+          data_type: double precision
+      - name: air_temperature
+        description: ""
+        meta:
+          data_type: double precision
+      - name: relative_humidity
+        description: ""
+        meta:
+          data_type: double precision
+      - name: wind_direction
+        description: ""
+        meta:
+          data_type: double precision
+      - name: Down_Cap
+        description: ""
+        meta:
+          data_type: double precision
+      - name: Up_Cap
+        description: ""
+        meta:
+          data_type: double precision
+      - name: is_public_holiday
+        description: ""
+        meta:
+          data_type: bigint
+      - name: electricity_consumption
+        description: ""
+        meta:
+          data_type: double precision
+      - name: electricity_consumption_Finnish_networks
+        description: ""
+        meta:
+          data_type: double precision
+      - name: electricity_consumption_forecast
+        description: ""
+        meta:
+          data_type: double precision
+      - name: deleted
+        description: ""
+        meta:
+          data_type: boolean
+
+  - name: stg_energy_consumption
+    description: "stg_energy_consumption"
+    columns:
+      - name: Up
+        description: ""
+        meta:
+          data_type: double precision
+      - name: Down
+        description: ""
+        meta:
+          data_type: double precision
+      - name: sp
+        description: ""
+        meta:
+          data_type: double precision
+      - name: cloud_amount
+        description: ""
+        meta:
+          data_type: double precision
+      - name: wind_speed
+        description: ""
+        meta:
+          data_type: double precision
+      - name: precipitation_amount
+        description: ""
+        meta:
+          data_type: double precision
+      - name: pressure
+        description: ""
+        meta:
+          data_type: double precision
+      - name: air_temperature
+        description: ""
+        meta:
+          data_type: double precision
+      - name: relative_humidity
+        description: ""
+        meta:
+          data_type: double precision
+      - name: wind_direction
+        description: ""
+        meta:
+          data_type: double precision
+      - name: Down_Cap
+        description: ""
+        meta:
+          data_type: double precision
+      - name: Up_Cap
+        description: ""
+        meta:
+          data_type: double precision
+      - name: is_public_holiday
+        description: ""
+        meta:
+          data_type: bigint
+      - name: electricity_consumption
+        description: ""
+        meta:
+          data_type: double precision
+      - name: electricity_consumption_Finnish_networks
+        description: ""
+        meta:
+          data_type: double precision
+      - name: electricity_consumption_forecast
+        description: ""
+        meta:
+          data_type: double precision
+      - name: deleted
+        description: ""
+        meta:
+          data_type: boolean
